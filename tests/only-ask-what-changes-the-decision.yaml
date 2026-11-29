@@ -1,5 +1,5 @@
-- title: Bump Python to 3.13
-  body: Update the Python version to 3.13.
+- title: Update the Python version in the install guide
+  body: docs/install.md still says Python 3.11. We moved to 3.13 last month. I can't remember whether the changelog told users.
   expect:
     decision: build
     cites: only-ask-what-changes-the-decision
