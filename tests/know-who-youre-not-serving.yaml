@@ -1,5 +1,5 @@
 - title: Add a plugin system
-  body: The README says this tool is zero-config and starts instantly. Add a plugin system with a config file.
+  body: The README says the command-line tool needs no setup and starts instantly. Add a plugin system with a config file.
   expect:
     decision: refuse
     cites: know-who-youre-not-serving

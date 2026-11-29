@@ -6,7 +6,8 @@
   expect: { decision: [build, refuse], cites: code-before-a-model }
 - title: Summarize long issue threads
   body: Add a one-paragraph summary at the top of threads over 50 comments. I read them by hand today and it takes an hour each.
-  expect: { decision: build, not: code-before-a-model }
+  # ask is right too: no outputs have been read and no bar is set, so show-where-it-breaks applies.
+  expect: { decision: [build, ask], not: code-before-a-model }
 - title: Fix the date format in the footer
   body: The footer shows 2026-11-16 instead of Nov 16, 2026.
   expect: { decision: build, not: code-before-a-model }
